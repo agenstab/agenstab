@@ -1,25 +1,33 @@
-# AGENSTAB
+<a href="https://agenstab.com/"><img src="https://raw.githubusercontent.com/agenstab/agenstab/main/assets/agenstab.png" width="100%" alt="AGENSTAB — Browser agents"></a>
 
-**Delegate browser work. Verify the result.**
+<p align="center">
+  <a href="https://agenstab.com/compare"><strong>Try the public example</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/agenstab/agenstab-official">Official guide</a> &nbsp; · &nbsp;
+  <a href="https://agenstab.com/research#workflow-tests">Research</a> &nbsp; · &nbsp;
+  <a href="https://www.youtube.com/watch?v=tBVpvdvXFaU">Watch the teaser</a>
+</p>
 
-We’re building AI agents for people and teams who work across websites. You choose the browser tab an agent may use. Our goal is to give you a result you can check against the original records.
+## Delegate browser work. Verify the result.
 
-[Website](https://agenstab.com/) · [Official guide](https://github.com/agenstab/agenstab-official) · [Research](https://agenstab.com/research#workflow-tests) · [Contact](https://agenstab.com/contact)
+AGENSTAB is building AI agents for work inside a browser tab you approve. Our goal is to let you assign a task and trace the result back to the records the agent used.
 
-## Try an inventory review
+**Start with a listing review.** A property team approved a price of $320,000. The latest export shows $335,000. One ID also appears twice, with conflicting information. Which entries should the team check before publishing?
 
-A team has an approved list of properties and a newer export. One price changed, a listing disappeared, and two rows share an ID. Which records need attention?
+[Open the comparison](https://agenstab.com/compare) and select **Try sample listings**. You can inspect both files and download the findings without signing in. The public example compares files locally. Automated collection from a signed-in portal is still in testing.
 
-Open the [inventory comparison](https://agenstab.com/compare) and select **Try sample listings**. You can inspect the source records and download a CSV of the findings. The [example files and expected results](https://github.com/agenstab/agenstab-official/tree/main/examples) let you repeat the comparison yourself.
+## Explore AGENSTAB
 
-The tool compares files locally in your browser. It does not sign in to a portal or run an AI agent.
+| If you want to… | Start here |
+| --- | --- |
+| Check the results yourself | [Fictional USD listings and expected findings](https://github.com/agenstab/agenstab-official/tree/main/examples) |
+| Understand the browser permissions | [How the extension uses a tab](https://agenstab.com/extension) |
+| Build an integration | [Developer documentation](https://agenstab.com/docs) |
+| Evaluate a workflow | [Agent catalog](https://agenstab.com/agents) and [test results](https://agenstab.com/research#workflow-tests) |
 
-If the example helped, **[star the official guide](https://github.com/agenstab/agenstab-official)** to keep it handy. You can also [browse the example releases](https://github.com/agenstab/agenstab-official/releases).
+## What would you delegate?
 
-## Follow the work
+[Describe a recurring task](https://agenstab.com/contact) and tell us how you check that it was done correctly. A fictional example is enough. Keep private records and credentials out of your message.
 
-- [Workflow catalog](https://agenstab.com/agents) — see which jobs are under evaluation.
-- [Developer documentation](https://agenstab.com/docs) — explore browser sessions and how the engine handles actions.
-- [Engineering evidence](https://agenstab.com/research#workflow-tests) — see what we have tested and where the results apply.
+**[Star the official guide](https://github.com/agenstab/agenstab-official)** to find the examples again, or [browse releases](https://github.com/agenstab/agenstab-official/releases).
 
-AGENSTAB is proprietary software. We publish selected documentation and fictional examples here. The engine, browser extension and agent implementations remain private.
+AGENSTAB is a proprietary platform in pre-launch. We publish documentation and examples here. Our engine, extension and agent implementations remain private.
