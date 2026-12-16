@@ -14,6 +14,8 @@ Open the [inventory comparison](https://agenstab.com/compare) and select **Try s
 
 The tool compares files locally in your browser. It does not sign in to a portal or run an AI agent.
 
+If the example helped, **[star the official guide](https://github.com/agenstab/agenstab-official)** to keep it handy. You can also [browse the example releases](https://github.com/agenstab/agenstab-official/releases).
+
 ## Follow the work
 
 - [Workflow catalog](https://agenstab.com/agents) — see which jobs are under evaluation.
